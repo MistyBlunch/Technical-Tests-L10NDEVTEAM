@@ -1,0 +1,13 @@
+# DOCX Parser Requirements
+# Note: lxml is preferred but xml.etree.ElementTree (built-in) is used as fallback
+# zipfile is built-in to Python standard library
+
+# Optional: Install lxml for better XML parsing performance
+# lxml>=4.6.0
+
+# All dependencies used in this script are part of Python standard library:
+# - zipfile (built-in)
+# - json (built-in) 
+# - xml.etree.ElementTree (built-in)
+# - os (built-in)
+# - typing (built-in, Python 3.5+)
